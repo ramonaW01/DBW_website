@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="Scientific analysis of Heliamphora" />
+        <meta name="author" content="Ramona Walch" />
+        <title>Heliamphora - Scientific Details</title>
+        
+        <link rel="icon" type="image/png" href="assets/Pasted image.png" />
+        
+        <script src="https://use.fontawesome.com/releases/v6.1.0/js/all.js" crossorigin="anonymous"></script>
+        
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Federant&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css" />
+        
+        <link href="css/styles.css" rel="stylesheet" />
+
+        <style>
+            /* Dunkelgrün Hintergrund */
+            .bg-plant-dark { background-color: #0A420A !important; }
+            /* Dunkelgrün Text */
+            .text-plant-dark { color: #0A420A !important; }
+            
+            /* Globaler Text ist dunkelgrün */
+            body { color: #0A420A; }
+            a { color: #0A420A; }
+            a:hover { color: #013220; }
+
+            .crop-image {
+                width: 100%;
+                height: 300px;
+                object-fit: cover;
+                display: block; 
+            }
+
+            .wave-container {
+                line-height: 0;
+                width: 100%;
+                overflow: hidden;
+            }
+        </style>
+    </head>
+    
+    <body id="page-top">
+        
+        <!-- NEU: Dropdown-Menü analog zu index.html -->
+        
+ <nav class="navbar bg-plant_dark text-uppercase fixed-top" id="mainNav" style="padding-bottom: 40px; border: none;">
+    <div class="container d-flex justify-content-between align-items-center">
+
+        <a class="navbar-brand" href="index.html">Botanical World</a>
+
+        <div class="dropdown">
+            <button class="btn btn-neon-plant dropdown-toggle" type="button" id="mainMenuDropdown" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" style="border-radius: 8px; padding: 10px 20px;">
+                <i class="fas fa-leaf me-2"></i> Menu
+            </button>
+
+            <ul class="dropdown-menu dropdown-menu-end shadow p-2" aria-labelledby="mainMenuDropdown" style="background-color: #0A420A; border: 1px solid var(--neon-plant); min-width: 260px;">
+                <li>
+                    <a class="dropdown-item dropdown-toggle text-white custom-neon-hover" data-bs-toggle="collapse" href="#plantList" role="button" aria-expanded="false">
+                        Botanical Collection
+                    </a>
+                    <div class="collapse" id="plantList">
+                        <ul class="list-unstyled ps-3 mt-1 mb-2 ms-2" style="border-left: 2px solid rgba(181, 255, 185, 0.3);">
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="cephalotus-details.html">Cephalotus</a></li>
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="darlingtonia-details.html">Darlingtonia</a></li>
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="dionaea-details.html">Dionaea</a></li>
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="drosera-details.html">Drosera</a></li>
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="heliamphora-details.html">Heliamphora</a></li>
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="nepenthes-details.html">Nepenthes</a></li>
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="sarracenia-details.html">Sarracenia</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li><a class="dropdown-item text-white custom-neon-hover" href="molecular.html">Molecular Mechanisms</a></li>
+                <li><a class="dropdown-item text-white custom-neon-hover" href="traps.html">Trap Mechanism</a></li>
+                <li><hr class="dropdown-divider" style="border-top: 1px solid rgba(181, 255, 185, 0.4); margin: 8px 0;"></li>
+                <li><a class="dropdown-item text-white custom-neon-hover" href="rxinsight.html">RXInsight</a></li>
+                <li><a class="dropdown-item text-white custom-neon-hover" href="datamodel.html">Data Model</a></li>
+                <li><a class="dropdown-item text-white custom-neon-hover" href="clustal_app/index.php">Sequence Alignment (Clustal-O)</a></li>
+                <li><hr class="dropdown-divider" style="border-top: 1px solid rgba(181, 255, 185, 0.4); margin: 8px 0;"></li>
+                <li><a class="dropdown-item text-white custom-neon-hover" href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div style="position: absolute; bottom: -49px; left: 0; width: 100%; overflow: hidden; line-height: 0;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none" style="width: 100%; height: 50px; display: block; fill: #0A420A;">
+            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+        </svg>
+    </div>
+</nav>
+
+
+        <header class="masthead bg-plant text-plant_dark text-center">
+            <div class="container d-flex align-items-center flex-column">
+                
+                <i class="fas fa-seedling fa-4x mb-4" style="color: #0A420A;"></i>
+
+                <h1 class="masthead-heading text-uppercase mb-0">Heliamphora</h1>
+                
+                <div class="divider-custom" style="color: #0A420A;">
+                    <div class="divider-custom-line"></div>
+                    <div class="divider-custom-icon"><i class="fas fa-seedling"></i></div>
+                    <div class="divider-custom-line"></div>
+                </div>
+                
+                <p class="masthead-subheading font-weight-light mb-0">Tepui Endemism - Hydroplaning - Enzyme Loss</p>
+            </div>
+        </header>
+
+        <div style="overflow: hidden; line-height: 0; background-color: #ffffff;">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" style="width: 100%; height: 50px; display: block; fill: #b5ffb9 ;">
+            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+        </svg>
+    </div>
+
+        <section class="page-section" style="padding-bottom: 0;">
+            <div class="container">
+                
+                <h2 class="page-section-heading text-center text-uppercase mb-0" style="color: #0A420A;">Scientific Abstract</h2>
+                
+                <div class="divider-custom" style="color: #0A420A;">
+                    <div class="divider-custom-line"></div>
+                    <div class="divider-custom-icon"><i class="fas fa-seedling"></i></div>
+                    <div class="divider-custom-line"></div>
+                </div>
+
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        
+                        <h4 class="text-uppercase mb-3 mt-4" style="color: #0A420A;">Habitat: Islands in the Sky</h4>
+                        <p class="lead mb-5">
+                            The genus <em>Heliamphora</em> is restricted to the summits of the Tepuis (tabletop mountains) in Venezuela, Guyana, and Brazil. These isolated environments, often called "islands in the sky," experience torrential rainfall and nutrient-poor sandstone soils. To survive the deluge, <em>Heliamphora</em> evolved a unique <strong>overflow pore</strong> (a slit in the pitcher wall) that regulates the fluid level, preventing the trap from becoming too heavy or washing away captured prey.
+                        </p>
+
+                        <h4 class="text-uppercase mb-3" style="color: #0A420A;">Primitive Digestion</h4>
+                        <p class="lead mb-5">
+                            Evolutionarily, <em>Heliamphora</em> is considered more primitive than <em>Sarracenia</em>. Remarkably, most species produce <strong>no digestive enzymes</strong> of their own. Instead, they rely entirely on a commensal community of bacteria to break down the prey. The inner surface of the pitcher is lined with fine, downward-pointing hairs that create an "aquaplaning" effect when wet, ensuring that insects lose their footing and slide into the bacterial broth below.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="page-section bg-plant_dark text-white mb-0" id="gallery" style="padding-top: 0; padding-bottom: 0;">
+            <!-- Welle: Weiße Sektion → Dunkelgrüne Galerie -->
+            <div style="overflow: hidden; line-height: 0; background-color: #0A420A;">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none" style="width: 100%; height: 60px; display: block; fill: #ffffff;">
+                    <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+                </svg>
+            </div>
+            
+            <div class="container py-5">
+                
+                <h2 class="page-section-heading text-center text-uppercase text-white">Visual Documentation</h2>
+                
+                <div class="divider-custom divider-light">
+                    <div class="divider-custom-line"></div>
+                    <div class="divider-custom-icon"><i class="fas fa-camera"></i></div>
+                    <div class="divider-custom-line"></div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="portfolio-item mx-auto">
+                            <img class="crop-image" src="assets/img/Plant5/1.jpg" alt="Heliamphora Detail 1" />
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="portfolio-item mx-auto">
+                            <img class="crop-image" src="assets/img/Plant5/2.jpg" alt="Heliamphora Detail 2" />
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="portfolio-item mx-auto">
+                            <img class="crop-image" src="assets/img/Plant5/3.jpg" alt="Heliamphora Detail 3" />
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="portfolio-item mx-auto">
+                            <img class="crop-image" src="assets/img/Plant5/4.jpg" alt="Heliamphora Detail 4" />
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="portfolio-item mx-auto">
+                            <img class="crop-image" src="assets/img/Plant5/5.jpg" alt="Heliamphora Detail 5" />
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="portfolio-item mx-auto">
+                            <img class="crop-image" src="assets/img/Plant5/6.jpg" alt="Heliamphora Detail 6" />
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-4">
+                    <a class="btn btn-xl btn-outline-light" href="index.html#portfolio">
+                        <i class="fas fa-arrow-left me-2"></i>
+                        Return to Main Collection
+                    </a>
+                </div>
+
+            </div>
+
+            <div style="overflow: hidden; line-height: 0; transform: rotate(180deg); margin-top: 50px;">
+                
+                <!-- Welle zwischen Galerie-Block und Footer -->
+            <div style="overflow: hidden; line-height: 0; background-color: #b5ffb9;">
+                <svg viewBox="0 0 1200 120" preserveAspectRatio="none" style="width: 100%; height: 60px; display: block; fill: #0A420A ;">
+                    <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+                </svg>
+            </div>
+
+      
+        
+        
+            <!-- Welle zwischen Galerie-Block und Footer -->
+            <div style="overflow: hidden; line-height: 0; background-color: #0A420A;">
+                <svg viewBox="0 0 1200 120" preserveAspectRatio="none" style="width: 100%; height: 60px; display: block; fill: #b5ffb9;">
+                    <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+                </svg>
+            </div>
+
+
+        </section>
+
+        <footer class="footer bg-plant text-plant_dark text-center" style="color: #0A420A">
+            <div class="container">
+                <div class="row">        
+                    <div class="col-lg-4 mb-5 mb-lg-0">
+                        <h4 class="text-uppercase mb-4">Academic Context</h4>
+                        <p class="lead mb-0">
+                            <strong>MSc in Bioinformatics</strong>
+                        <br />
+                        Universitat Pompeu Fabra (UPF)
+                        <br />        
+                        <span style="font-size: 0.9em;">
+                            in collaboration with<br>
+                            Universitat de Barcelona (UB)
+                        </span>
+                        </p>
+                    </div>
+                    <div class="col-lg-4 mb-5 mb-lg-0">
+                        <h4 class="text-uppercase mb-4">Connect</h4>
+                        <a class="btn btn-outline-light btn-social mx-1" href="https://www.linkedin.com/in/ramona-walch-4b4048343" target="_blank">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                    <div class="col-lg-4">
+                        <h4 class="text-uppercase mb-4">About this Project</h4>
+                        <p class="lead mb-0">
+                            A scientific portfolio analyzing the 
+                            molecular mechanisms and habitats of carnivorous plants.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <div class="copyright py-4 text-center text-white">
+            <div class="container"><small>Copyright &copy; 2026 Ramona M. Walch </small></div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="js/scripts.js"></script>
+    </body>
+</html>

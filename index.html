@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="Webpage for BDW" content="" />
+        <meta name="Ramona M. Walch" content="" />
+        <title>Botanical World</title>
+        
+        <!-- Favicon-->
+        <link rel="icon" type="image/png" href="assets/Pasted image.png" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v6.1.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts--><link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Federant&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css" />
+        <!-- Im <head> hinzufügen, vor styles.css -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+    
+    <style>
+    /* Hintergrund- und Textfarben */
+    .bg-plant_dark { background-color: #0A420A !important; }
+    .text-plant_dark { color: #0A420A !important; }
+
+    /* Portfolio Hover-Effekt & abgerundete Ecken */
+    .portfolio-item .portfolio-item-caption {
+        background-color: rgba(10, 66, 10, 0.9) !important;
+        transition: all 0.3s ease;
+        border-radius: 0.75rem; 
+    }
+    
+    .portfolio-item img {
+        border-radius: 0.75rem; 
+    }
+
+    /* NEU: Rahmen und Leuchteffekt für alle Buttons */
+    .btn {
+        border: 2px solid #0A420A !important; /* Dunkelgrüner Rahmen */
+        transition: all 0.3s ease-in-out;
+    }
+
+    /* Effekt beim Drüberfahren (Hover) und Klicken (Active/Focus) */
+    .btn:hover, .btn:active, .btn:focus {
+        box-shadow: 0 0 15px 5px rgba(181, 255, 185, 0.8) !important; /* Hellgrüner Glow */
+        border-color: #b5ffb9 !important; /* Rahmen wird hellgrün */
+        outline: none;
+    }
+</style>
+
+</head>
+    <body id="page-top">
+    
+        <!-- Navigation-->
+ 
+ <nav class="navbar bg-plant_dark text-uppercase fixed-top" id="mainNav" style="padding-bottom: 40px; border: none;">
+    <div class="container d-flex justify-content-between align-items-center">
+
+        <a class="navbar-brand" href="index.html">Botanical World</a>
+
+        <div class="dropdown">
+            <button class="btn btn-neon-plant dropdown-toggle" type="button" id="mainMenuDropdown" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" style="border-radius: 8px; padding: 10px 20px;">
+                <i class="fas fa-leaf me-2"></i> Menu
+            </button>
+
+            <ul class="dropdown-menu dropdown-menu-end shadow p-2" aria-labelledby="mainMenuDropdown" style="background-color: #0A420A; border: 1px solid var(--neon-plant); min-width: 260px;">
+                <li>
+                    <a class="dropdown-item dropdown-toggle text-white custom-neon-hover" data-bs-toggle="collapse" href="#plantList" role="button" aria-expanded="false">
+                        Botanical Collection
+                    </a>
+                    <div class="collapse" id="plantList">
+                        <ul class="list-unstyled ps-3 mt-1 mb-2 ms-2" style="border-left: 2px solid rgba(181, 255, 185, 0.3);">
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="cephalotus-details.html">Cephalotus</a></li>
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="darlingtonia-details.html">Darlingtonia</a></li>
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="dionaea-details.html">Dionaea</a></li>
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="drosera-details.html">Drosera</a></li>
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="heliamphora-details.html">Heliamphora</a></li>
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="nepenthes-details.html">Nepenthes</a></li>
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="sarracenia-details.html">Sarracenia</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li><a class="dropdown-item text-white custom-neon-hover" href="molecular.html">Molecular Mechanisms</a></li>
+                <li><a class="dropdown-item text-white custom-neon-hover" href="traps.html">Trap Mechanism</a></li>
+                <li><hr class="dropdown-divider" style="border-top: 1px solid rgba(181, 255, 185, 0.4); margin: 8px 0;"></li>
+                <li><a class="dropdown-item text-white custom-neon-hover" href="rxinsight.html">RXInsight</a></li>
+                <li><a class="dropdown-item text-white custom-neon-hover" href="datamodel.html">Data Model</a></li>
+                <li><a class="dropdown-item text-white custom-neon-hover" href="clustal_app/index.php">Sequence Alignment (Clustal-O)</a></li>
+                <li><hr class="dropdown-divider" style="border-top: 1px solid rgba(181, 255, 185, 0.4); margin: 8px 0;"></li>
+                <li><a class="dropdown-item text-white custom-neon-hover" href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div style="position: absolute; bottom: -49px; left: 0; width: 100%; overflow: hidden; line-height: 0;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none" style="width: 100%; height: 50px; display: block; fill: #0A420A;">
+            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+        </svg>
+    </div>
+</nav>
+
+        <!-- Masthead-->
+        <header class="hero">
+    <div class="hero-content">
+        <h1>Botanical World</h1>
+        <a href="#portfolio" class="btn btn-neon-plant">Explore Collection</a>
+    </div>
+</header>
+        <!-- Portfolio Section-->
+        <section class="page-section portfolio" id="portfolio">
+            <div class="container">
+                <!-- Portfolio Section Heading-->
+                <h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">Botanical Collection</h2>
+                <!-- Icon Divider-->
+                <div class="divider-custom">
+                    <div class="divider-custom-line"></div>
+                    <div class="divider-custom-icon"><i class="fas fa-seedling"></i></div>
+                    <div class="divider-custom-line"></div>
+                </div>
+                <!-- Portfolio Grid Items-->
+                <div class="row justify-content-center">
+                    <!-- Portfolio Item 1-->
+                    <div class="col-md-6 col-lg-4 mb-5">
+                        <div class="portfolio-item mx-auto" data-bs-toggle="modal" data-bs-target="#portfolioModal1">
+                            <div class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
+                                <div class="portfolio-item-caption-content text-center text-white"><i class="fas fa-plus fa-3x"></i></div>
+                            </div>
+                            <img class="img-fluid" src="assets/img/plant1.jpg" alt="Sarracenia flava" />
+                        </div>
+                    </div>
+                    <!-- Portfolio Item 2-->
+                    <div class="col-md-6 col-lg-4 mb-5">
+                        <div class="portfolio-item mx-auto" data-bs-toggle="modal" data-bs-target="#portfolioModal2">
+                            <div class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
+                                <div class="portfolio-item-caption-content text-center text-white"><i class="fas fa-plus fa-3x"></i></div>
+                            </div>
+                            <img class="img-fluid" src="assets/img/plant2.jpg" alt="Drosera binata" />
+                        </div>
+                    </div>
+                    <!-- Portfolio Item 3-->
+                    <div class="col-md-6 col-lg-4 mb-5">
+                        <div class="portfolio-item mx-auto" data-bs-toggle="modal" data-bs-target="#portfolioModal3">
+                            <div class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
+                                <div class="portfolio-item-caption-content text-center text-white"><i class="fas fa-plus fa-3x"></i></div>
+                            </div>
+                            <img class="img-fluid" src="assets/img/plant3.jpg" alt="Cephalotus follicularis" />
+                        </div>
+                    </div>
+                    <!-- Portfolio Item 4-->
+                    <div class="col-md-6 col-lg-4 mb-5 mb-lg-0">
+                        <div class="portfolio-item mx-auto" data-bs-toggle="modal" data-bs-target="#portfolioModal4">
+                            <div class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
+                                <div class="portfolio-item-caption-content text-center text-white"><i class="fas fa-plus fa-3x"></i></div>
+                            </div>
+                            <img class="img-fluid" src="assets/img/plant4.jpg" alt="Darlingtonia californica" />
+                        </div>
+                    </div>
+                    <!-- Portfolio Item 5-->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="portfolio-item mx-auto" data-bs-toggle="modal" data-bs-target="#portfolioModal5">
+                            <div class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
+                                <div class="portfolio-item-caption-content text-center text-white"><i class="fas fa-plus fa-3x"></i></div>
+                            </div>
+                            <img class="img-fluid" src="assets/img/plant6.jpg" alt="Heliamphora" />
+                        </div>
+                    </div>
+                    <!-- Portfolio Item  6-->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="portfolio-item mx-auto" data-bs-toggle="modal" data-bs-target="#portfolioModal6">
+                            <div class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
+                                <div class="portfolio-item-caption-content text-center text-white"><i class="fas fa-plus fa-3x"></i></div>
+                            </div>
+                            <img class="img-fluid" src="assets/img/plant7.jpg" alt="Nepenthes" />
+                        </div>
+                    </div>
+                    <!-- Portfolio Item  7-->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="portfolio-item mx-auto" data-bs-toggle="modal" data-bs-target="#portfolioModal7">
+                            <div class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100">
+                                <div class="portfolio-item-caption-content text-center text-white"><i class="fas fa-plus fa-3x"></i></div>
+                            </div>
+                            <img class="img-fluid" src="assets/img/Gemini_Generated_Image_5x32pl5x32pl5x32.png" alt="Dionaea muscipula" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- About Section-->
+        <section class="page-section bg-plant mb-0" id="about" style="color: #0A420A; padding: 0;">
+            <div style="overflow: hidden; line-height: 0; margin-bottom: -1px;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none" style="width: 100%; height: 60px; display: block; fill: #ffffff;">
+            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+        </svg>
+    </div>
+            <div class="container py-5">
+                <!-- About Section Heading-->
+                <h2 class="page-section-heading text-center text-uppercase" style="color: #0A420A;" >Molecular Mechanisms</h2>
+                <!-- Icon Divider-->
+                <div class="divider-custom" style="color: #0A420A;">
+                    <div class="divider-custom-line"></div>
+                    <div class="divider-custom-icon"><i class="fas fa-seedling"></i></div>
+                    <div class="divider-custom-line"></div>
+                </div>
+                <!-- About Section Content-->
+                <div class="row">
+                    <div class="col-lg-4 ms-auto"><p class="lead">The digestive fluid contains a complex cocktail of <strong>hydrolytic enzymes</strong>. Proteases, chitinases, and phosphatases are secreted to break down the prey's exoskeleton and soft tissue. This process mimics the molecular activity found in animal stomachs.</p></div>
+                    <div class="col-lg-4 me-auto"><p class="lead">On a cellular level, specialized <strong>transporter proteins</strong> in the gland cells activate upon stimulation. These active transport mechanisms facilitate the rapid uptake of nitrogen and phosphorus directly into the cytoplasm, bypassing the need for root absorption.</p></div>
+                </div>
+                <!-- About Section Button-->                        <div class="text-center mt-4">
+    <a class="btn btn-xl btn-dark-glow" style="color: #0A420A;" href="molecular.html">
+        <i class="fas fa-download me-2"></i>
+        Molecular Mechanism!
+    </a>
+    <a class="btn btn-xl ms-3 btn-dark-glow" style="color: #0A420A;" href="traps.html">
+        <i class="fas fa-leaf me-2"></i>
+        Trap Types
+    </a>
+</div>
+</div>
+<div style="overflow: hidden; line-height: 0; transform: rotate(180deg); margin-top: -1px;">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none" style="width: 100%; height: 60px; display: block; fill: #ffffff;">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+    </svg>
+</div>
+        </section>
+        <!-- Contact Section-->
+        <section class="page-section" id="contact" style="padding-bottom: 0;">
+            <div class="container">
+                <h2 class="page-section-heading text-center text-uppercase text-secondary mb-0">Contact Me</h2>
+                <div class="divider-custom">
+                    <div class="divider-custom-line"></div>
+                    <div class="divider-custom-icon"><i class="fas fa-seedling"></i></div>
+                    <div class="divider-custom-line"></div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8 text-center">
+                        <p class="lead mb-4">
+                        For scientific inquiries, data exchange, and collaboration:
+                        </p>
+                        <div class="mb-5 d-flex align-items-center justify-content-center">
+                            <i class="fas fa-envelope fa-2x mb-3 text-secondary d-block"></i>
+                            <a class="fs-5 h4 ms-2 text-dark" href="mailto:ramonamaria.walch01@estudiant.upf.edu">
+                            ramonamaria.walch01@estudiant.upf.edu
+                            </a>
+                        </div>
+
+                    <div class="social-contact-wrapper">
+    <a class="btn-contact-social" href="https://www.linkedin.com/in/ramona-walch-4b4048343" target="_blank" title="LinkedIn">
+        <i class="fab fa-linkedin-in"></i>
+    </a>
+    
+    <a class="btn-contact-social" href="https://github.com/ramonaW01/DBW_website.git" target="_blank" title="GitHub">
+        <i class="fab fa-github"></i>
+    </a>
+</div>
+                    </div>
+                </div>
+            </div>
+            <div style="overflow: hidden; line-height: 0; transform: rotate(180deg); margin-top: 50px;">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none" style="width: 100%; height: 60px; display: block; fill: #0A420A;">
+                    <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+                </svg>
+            </div>
+        </section>
+
+        <footer class="footer bg-plant text-plant_dark text-center" style="color: #0A420A">
+            <div class="container">
+                <div class="row">        
+                    <div class="col-lg-4 mb-5 mb-lg-0">
+                        <h4 class="text-uppercase mb-4">Academic Context</h4>
+                        <p class="lead mb-0">
+                            <strong>MSc in Bioinformatics</strong>
+                        <br />
+                        Universitat Pompeu Fabra (UPF)
+                        <br />        
+                        <span style="font-size: 0.9em;">
+                            in collaboration with<br>
+                            Universitat de Barcelona (UB)
+                        </span>
+                        </p>
+                    </div>
+                    <div class="col-lg-4 mb-5 mb-lg-0">
+                        <h4 class="text-uppercase mb-4">Connect</h4>
+                        <a class="btn btn-outline-light btn-social mx-1" href="https://www.linkedin.com/in/ramona-walch-4b4048343" target="_blank">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                    <div class="col-lg-4">
+                        <h4 class="text-uppercase mb-4">About this Project</h4>
+                        <p class="lead mb-0">
+                            A scientific portfolio analyzing the 
+                            molecular mechanisms and habitats of carnivorous plants.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <div class="copyright py-4 text-center text-white">
+            <div class="container"><small>Copyright &copy; 2026 Ramona M. Walch </small></div>
+        </div>
+
+        <div class="portfolio-modal modal fade" id="portfolioModal1" tabindex="-1" aria-labelledby="portfolioModal1" aria-hidden="true">
+            <div class="modal-dialog modal-md">
+                <div class="modal-content">
+                    <div class="modal-header border-0"><button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button></div>
+                    <div class="modal-body text-center pb-5">
+                        <div class="container">
+                            <div class="row justify-content-center">
+                                <div class="col-lg-8">
+                                    <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Sarracenia flava</h2>
+                                    <div class="divider-custom">
+                                        <div class="divider-custom-line" style="background-color: #013220;"></div>
+                                        <div class="divider-custom-icon" style="color: #013220;"><i class="fas fa-seedling"></i></div>
+                                        <div class="divider-custom-line" style="background-color: #013220;"></div>
+                                    </div>
+                                    <img class="img-fluid rounded mb-5" src="assets/img/Plant1/2.jpg" alt ="Sarracenia flava" />
+                                    <p class="mb-4 text-start">
+                                        <em>Sarracenia flava</em>, commonly known as the Yellow Pitcher Plant, is characterized by its tall, trumpet-shaped pitchers which can reach heights of nearly a meter. Native to the coastal plains of the southeastern United States, it utilizes a passive pitfall trap mechanism. Insects are attracted by nectar secretions on the peristome and lid, become intoxicated, and fall into the digestive fluid at the base of the tube.
+                                    </p>
+                                    <div class="text-start mb-5">
+                                        <ul class="list-unstyled">
+                                            <li><strong>Family:</strong> Sarraceniaceae</li>
+                                            <li><strong>Trap Type:</strong> Passive Pitfall</li>
+                                            <li><strong>Mechanism:</strong> Gravity & Waxy Surface</li>
+                                        </ul>
+                                    </div>
+                                    <div class="d-flex justify-content-center gap-3">
+                                        <a class="btn btn-success btn-lg" href="sarracenia-details.html">
+                                            <i class="fas fa-seedling me-2"></i> More Information
+                                        </a>
+                                        <button class="btn btn-secondary btn-lg" data-bs-dismiss="modal">
+                                            <i class="fas fa-xmark me-2"></i> Close
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="portfolio-modal modal fade" id="portfolioModal2" tabindex="-1" aria-labelledby="portfolioModal2" aria-hidden="true">
+            <div class="modal-dialog modal-md">
+                <div class="modal-content">
+                    <div class="modal-header border-0">
+                        <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center pb-5">
+                        <div class="container">
+                            <div class="row justify-content-center">
+                                <div class="col-lg-8">
+                                    <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Drosera binata</h2>
+                                    <div class="divider-custom">
+                                        <div class="divider-custom-line" style="color: #013220;"></div>
+                                        <div class="divider-custom-icon" style="color: #013220;"><i class="fas fa-seedling"></i></div>
+                                        <div class="divider-custom-line" style="color: #013220;"></div>
+                                    </div>
+                                    <img class="img-fluid rounded mb-5" src="assets/img/Plant2/2.jpg" alt="Drosera binata" />
+                                    <p class="mb-4 text-start">
+                                        <em>Drosera binata</em>, commonly known as the Forked Sundew, is distinct for its branching, antler-like leaves. Native to Australia and New Zealand, it employs an active adhesive trap mechanism. Stalked glands cover the leaf surface, secreting a sticky mucilage that ensnares prey. Upon capture, the leaf slowly curls to maximize digestive surface area.
+                                    </p>
+                                    <div class="text-start mb-5">
+                                        <ul class="list-unstyled">
+                                            <li><strong>Family:</strong> Droseraceae</li>
+                                            <li><strong>Trap Type:</strong> Active Adhesive (Flypaper)</li>
+                                            <li><strong>Mechanism:</strong> Thigmonasty & Mucilage Adhesion</li>
+                                        </ul>
+                                    </div>
+                                    <div class="d-flex justify-content-center gap-3">
+                                        <a class="btn btn-success btn-lg" href="drosera-details.html">
+                                            <i class="fas fa-seedling me-2"></i> More Information
+                                        </a>
+                                        <button class="btn btn-secondary btn-lg" data-bs-dismiss="modal">
+                                            <i class="fas fa-xmark me-2"></i> Close 
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="portfolio-modal modal fade" id="portfolioModal3" tabindex="-1" aria-labelledby="portfolioModal3" aria-hidden="true">
+            <div class="modal-dialog modal-md">
+                <div class="modal-content">
+                    <div class="modal-header border-0">
+                        <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center pb-5">
+                        <div class="container">
+                            <div class="row justify-content-center">
+                                <div class="col-lg-8">
+                                    <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Cephalotus follicularis</h2>
+                                    <div class="divider-custom">
+                                        <div class="divider-custom-line" style="background-color: #013220;"></div>
+                                        <div class="divider-custom-icon" style="color: #013220;"><i class="fas fa-seedling"></i></div>
+                                        <div class="divider-custom-line" style="background-color: #013220;"></div>
+                                    </div>
+                                    <img class="img-fluid rounded mb-5" src="assets/img/Plant3/3.png" alt="Cephalotus follicularis" />
+                                    <p class="mb-4 text-start">
+                                        <em>Cephalotus follicularis</em>, the Albany Pitcher Plant, is a prime example of evolutionary convergence. Although it looks strikingly similar to <em>Nepenthes</em>, it is genetically unrelated and evolved independently in Southwestern Australia. It features a complex, toothed peristome to retain prey and utilizes a passive pitfall mechanism.
+                                    </p>
+                                    <div class="text-start mb-5">
+                                        <ul class="list-unstyled">
+                                            <li><strong>Family:</strong> Cephalotaceae</li>
+                                            <li><strong>Trap Type:</strong> Passive Pitfall</li>
+                                            <li><strong>Mechanism:</strong> Peristome Teeth & Digestive Fluid</li>
+                                        </ul>
+                                    </div>
+                                    <div class="d-flex justify-content-center gap-3">
+                                        <a class="btn btn-success btn-lg" href="cephalotus-details.html">
+                                            <i class="fas fa-microscope me-2"></i> More Information
+                                        </a>
+                                        <button class="btn btn-secondary btn-lg" data-bs-dismiss="modal">
+                                            <i class="fas fa-xmark me-2"></i> Close
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> 
+        <!-- Portfolio Modal 4-->
+<div class="portfolio-modal modal fade" id="portfolioModal4" tabindex="-1" aria-labelledby="portfolioModal4" aria-hidden="true">
+            <div class="modal-dialog modal-md">
+                <div class="modal-content">
+                    <div class="modal-header border-0">
+                        <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center pb-5">
+                        <div class="container">
+                            <div class="row justify-content-center">
+                                <div class="col-lg-8">
+                                    <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Darlingtonia californica</h2>
+                                    <div class="divider-custom">
+                                        <div class="divider-custom-line" style="background-color: #013220;"></div>
+                                        <div class="divider-custom-icon" style="color: #013220;"><i class="fas fa-seedling"></i></div>
+                                        <div class="divider-custom-line" style="background-color: #013220;"></div>
+                                    </div>
+                                    <img class="img-fluid rounded mb-5" src="assets/img/Plant4/5.jpg" alt="Darlingtonia californica" />
+                                    <p class="mb-4 text-start">
+                                        <em>Darlingtonia californica</em>, also known as the Cobra Lily, is unique to Northern California and Oregon. Unlike other pitcher plants, it does not collect rainwater. Instead, it pumps water from its roots into the pitcher. It uses a "Lobster-pot" trap mechanism where insects enter through a small opening underneath the swollen hood, confused by translucent "windows" (fenestrations) that look like false exits.
+                                    </p>
+                                    <div class="text-start mb-5">
+                                        <ul class="list-unstyled">
+                                            <li><strong>Family:</strong> Sarraceniaceae</li>
+                                            <li><strong>Trap Type:</strong> Passive Pitfall ("Lobster-pot")</li>
+                                            <li><strong>Mechanism:</strong> False Exits (Fenestrations) & Bacteria</li>
+                                        </ul>
+                                    </div>
+                                    <div class="d-flex justify-content-center gap-3">
+                                        <a class="btn btn-success btn-lg" href="darlingtonia-details.html"><i class="fas fa-microscope me-2"></i> More Information</a>
+                                        <button class="btn btn-secondary btn-lg" data-bs-dismiss="modal"><i class="fas fa-xmark me-2"></i> Close</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="portfolio-modal modal fade" id="portfolioModal5" tabindex="-1" aria-labelledby="portfolioModal5" aria-hidden="true">
+            <div class="modal-dialog modal-md">
+                <div class="modal-content">
+                    <div class="modal-header border-0">
+                        <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center pb-5">
+                        <div class="container">
+                            <div class="row justify-content-center">
+                                <div class="col-lg-8">
+                                    <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Heliamphora</h2>
+                                    <div class="divider-custom">
+                                        <div class="divider-custom-line" style="background-color: #013220;"></div>
+                                        <div class="divider-custom-icon" style="color: #013220;"><i class="fas fa-seedling"></i></div>
+                                        <div class="divider-custom-line" style="background-color: #013220;"></div>
+                                    </div>
+                                    <img class="img-fluid rounded mb-5" src="assets/img/Plant5/2.jpg" alt="Heliamphora" />
+                                    <p class="mb-4 text-start">
+                                        <em>Heliamphora</em>, known as the Sun Pitcher, is endemic to the Tepuis (tabletop mountains) of the Guiana Highlands in South America. Unlike other pitcher plants, it lacks a lid (operculum) and relies on a specialized "nectar spoon" appendage. To cope with the heavy rainfall of its habitat, it has evolved a drainage slit (overflow pore) to maintain a constant fluid level and prevent the trap from toppling over.
+                                    </p>
+                                    <div class="text-start mb-5">
+                                        <ul class="list-unstyled">
+                                            <li><strong>Family:</strong> Sarraceniaceae</li>
+                                            <li><strong>Trap Type:</strong> Passive Pitfall</li>
+                                            <li><strong>Mechanism:</strong> Aquaplaning & Bacterial Digestion</li>
+                                        </ul>
+                                    </div>
+                                    <div class="d-flex justify-content-center gap-3">
+                                        <a class="btn btn-success btn-lg" href="heliamphora-details.html"><i class="fas fa-microscope me-2"></i> More Information</a>
+                                        <button class="btn btn-secondary btn-lg" data-bs-dismiss="modal"><i class="fas fa-xmark me-2"></i> Close</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="portfolio-modal modal fade" id="portfolioModal6" tabindex="-1" aria-labelledby="portfolioModal6" aria-hidden="true">
+            <div class="modal-dialog modal-md">
+                <div class="modal-content">
+                    <div class="modal-header border-0">
+                        <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center pb-5">
+                        <div class="container">
+                            <div class="row justify-content-center">
+                                <div class="col-lg-8">
+                                    <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Nepenthes</h2>
+                                    <div class="divider-custom">
+                                        <div class="divider-custom-line" style="background-color: #013220;"></div>
+                                        <div class="divider-custom-icon" style="color: #013220;"><i class="fas fa-seedling"></i></div>
+                                        <div class="divider-custom-line" style="background-color: #013220;"></div>
+                                    </div>
+                                    <img class="img-fluid rounded mb-5" src="assets/img/Plant6/6.jpg" alt="Nepenthes" />
+                                    <p class="mb-4 text-start">
+                                        <em>Nepenthes</em>, commonly known as Tropical Pitcher Plants or "Monkey Cups," represent the pinnacle of passive trap evolution. Primarily found in Southeast Asia, they grow as climbing vines. Their pitchers are famous for containing a viscoelastic biopolymer fluid that behaves non-Newtonianly, making it nearly impossible for insects to escape once they touch the liquid surface.
+                                    </p>
+                                    <div class="text-start mb-5">
+                                        <ul class="list-unstyled">
+                                            <li><strong>Family:</strong> Nepenthaceae</li>
+                                            <li><strong>Trap Type:</strong> Passive Pitfall (Viscoelastic)</li>
+                                            <li><strong>Mechanism:</strong> Peristome Aquaplaning & Enzymatic Fluid</li>
+                                        </ul>
+                                    </div>
+                                    <div class="d-flex justify-content-center gap-3">
+                                        <a class="btn btn-success btn-lg" href="nepenthes-details.html"><i class="fas fa-microscope me-2"></i> More Information</a>
+                                        <button class="btn btn-secondary btn-lg" data-bs-dismiss="modal"><i class="fas fa-xmark me-2"></i> Close</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="portfolio-modal modal fade" id="portfolioModal7" tabindex="-1" aria-labelledby="portfolioModal7" aria-hidden="true">
+            <div class="modal-dialog modal-md">
+                <div class="modal-content">
+                    <div class="modal-header border-0">
+                        <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body text-center pb-5">
+                        <div class="container">
+                            <div class="row justify-content-center">
+                                <div class="col-lg-8">
+                                    <h2 class="portfolio-modal-title text-secondary text-uppercase mb-0">Dionaea muscipula</h2>
+                                    <div class="divider-custom">
+                                        <div class="divider-custom-line" style="background-color: #013220;"></div>
+                                        <div class="divider-custom-icon" style="color: #013220;"><i class="fas fa-seedling"></i></div>
+                                        <div class="divider-custom-line" style="background-color: #013220;"></div>
+                                    </div>
+                                    <img class="img-fluid rounded mb-5" src="assets/img/Plant7/3.jpg" alt="Dionaea muscipula" />
+                                    <p class="mb-4 text-start">
+                                        <em>Dionaea muscipula</em>, the Venus Flytrap, is the most iconic carnivorous plant, native only to the subtropical wetlands of the Carolinas (USA). It employs a rapid "snap trap" mechanism driven by electrical signals (action potentials). The trap possesses trigger hairs; two touches within 20 seconds are required to close the trap, a failsafe mechanism to save energy and avoid false alarms caused by raindrops or debris.
+                                    </p>
+                                    <div class="text-start mb-5">
+                                        <ul class="list-unstyled">
+                                            <li><strong>Family:</strong> Droseraceae</li>
+                                            <li><strong>Trap Type:</strong> Active Snap Trap</li>
+                                            <li><strong>Mechanism:</strong> Thigmonasty & Action Potential</li>
+                                        </ul>
+                                    </div>
+                                    <div class="d-flex justify-content-center gap-3">
+                                        <a class="btn btn-success btn-lg" href="dionaea-details.html"><i class="fas fa-microscope me-2"></i> More Information</a>
+                                        <button class="btn btn-secondary btn-lg" data-bs-dismiss="modal"><i class="fas fa-xmark me-2"></i> Close</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="js/scripts.js"></script>
+        <!-- <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script> -->
+    </body>
+</html>
+
+

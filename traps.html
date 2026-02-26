@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <title>Trap Architectures - Botanical World</title>
+        
+        <link rel="icon" type="image/png" href="assets/Pasted image.png" />
+        <script src="https://use.fontawesome.com/releases/v6.1.0/js/all.js" crossorigin="anonymous"></script>
+        
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Federant&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css" />
+        
+         <link href="css/styles.css" rel="stylesheet" />
+        <style>
+            /* Dunkelgrün Hintergrund */
+            .bg-plant-dark { background-color: #0A420A !important; }
+            /* Dunkelgrün Text */
+            .text-plant-dark { color: #0A420A !important; }
+            
+            /* Globaler Text ist dunkelgrün */
+            body { color: #0A420A; }
+            a { color: #0A420A; }
+            a:hover { color: #013220; }
+
+            .crop-image {
+                width: 100%;
+                height: 300px;
+                object-fit: cover;
+                display: block; 
+            }
+
+            .wave-container {
+                line-height: 0;
+                width: 100%;
+                overflow: hidden;
+            }
+        </style>
+    </head>
+           
+    <body id="page-top">
+        
+        
+ <nav class="navbar bg-plant_dark text-uppercase fixed-top" id="mainNav" style="padding-bottom: 40px; border: none;">
+    <div class="container d-flex justify-content-between align-items-center">
+
+        <a class="navbar-brand" href="index.html">Botanical World</a>
+
+        <div class="dropdown">
+            <button class="btn btn-neon-plant dropdown-toggle" type="button" id="mainMenuDropdown" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" style="border-radius: 8px; padding: 10px 20px;">
+                <i class="fas fa-leaf me-2"></i> Menu
+            </button>
+
+            <ul class="dropdown-menu dropdown-menu-end shadow p-2" aria-labelledby="mainMenuDropdown" style="background-color: #0A420A; border: 1px solid var(--neon-plant); min-width: 260px;">
+                <li>
+                    <a class="dropdown-item dropdown-toggle text-white custom-neon-hover" data-bs-toggle="collapse" href="#plantList" role="button" aria-expanded="false">
+                        Botanical Collection
+                    </a>
+                    <div class="collapse" id="plantList">
+                        <ul class="list-unstyled ps-3 mt-1 mb-2 ms-2" style="border-left: 2px solid rgba(181, 255, 185, 0.3);">
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="cephalotus-details.html">Cephalotus</a></li>
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="darlingtonia-details.html">Darlingtonia</a></li>
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="dionaea-details.html">Dionaea</a></li>
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="drosera-details.html">Drosera</a></li>
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="heliamphora-details.html">Heliamphora</a></li>
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="nepenthes-details.html">Nepenthes</a></li>
+                            <li><a class="dropdown-item text-white custom-neon-hover py-2" style="font-size: 0.85em;" href="sarracenia-details.html">Sarracenia</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li><a class="dropdown-item text-white custom-neon-hover" href="molecular.html">Molecular Mechanisms</a></li>
+                <li><a class="dropdown-item text-white custom-neon-hover" href="traps.html">Trap Mechanism</a></li>
+                <li><hr class="dropdown-divider" style="border-top: 1px solid rgba(181, 255, 185, 0.4); margin: 8px 0;"></li>
+                <li><a class="dropdown-item text-white custom-neon-hover" href="rxinsight.html">RXInsight</a></li>
+                <li><a class="dropdown-item text-white custom-neon-hover" href="datamodel.html">Data Model</a></li>
+                <li><a class="dropdown-item text-white custom-neon-hover" href="clustal_app/index.php">Sequence Alignment (Clustal-O)</a></li>
+                <li><hr class="dropdown-divider" style="border-top: 1px solid rgba(181, 255, 185, 0.4); margin: 8px 0;"></li>
+                <li><a class="dropdown-item text-white custom-neon-hover" href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div style="position: absolute; bottom: -49px; left: 0; width: 100%; overflow: hidden; line-height: 0;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none" style="width: 100%; height: 50px; display: block; fill: #0A420A;">
+            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+        </svg>
+    </div>
+</nav>
+
+
+<header class="masthead bg-plant text-plant_dark text-center" style="padding-top: 200px; padding-bottom: 100px;">
+    <div class="container d-flex align-items-center flex-column">
+        <h1 class="masthead-heading text-uppercase mb-0">Trap Architectures</h1>
+                <div class="divider-custom" style="color: #0A420A;">
+                    <div class="divider-custom-line"></div>
+                    <div class="divider-custom-icon"><i class="fas fa-microscope"></i></div>
+                    <div class="divider-custom-line"></div>
+                </div>
+                <p class="masthead-subheading font-weight-light mb-0">Diversity of Carnivorous Capture Strategies</p>
+            </div>
+        </header>
+
+
+    <div style="overflow: hidden; line-height: 0; background-color: #ffffff;">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none" style="width: 100%; height: 50px; display: block; fill: #b5ffb9 ;">
+            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+        </svg>
+    </div>
+
+        <section class="page-section mt-5" style="padding-bottom: 0;">
+            <div class="container">
+                <div class="row mb-5">
+                    <div class="col-lg-6 mx-auto">
+                        <div class="trap-card">
+                            <i class="fas fa-vial trap-icon"></i>
+                            <h3 class="text-uppercase">Pitfall Traps</h3>
+                            <p><strong>Example:</strong> <em>Nepenthes, Sarracenia</em></p>
+                            <p>A passive trap where leaves form a deep pitcher. Prey slips on the slippery peristome and falls into a pool of digestive enzymes.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 mb-4">
+                        <div class="trap-card">
+                            <i class="fas fa-compress-arrows-alt trap-icon"></i>
+                            <h3 class="text-uppercase">Snap Traps</h3>
+                            <p><strong>Example:</strong> <em>Dionaea muscipula</em></p>
+                            <p>An active trap triggered by touch. Rapid cell volume changes cause the lobes to snap shut in less than a second.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 mb-4">
+                        <div class="trap-card">
+                            <i class="fas fa-droplet trap-icon"></i>
+                            <h3 class="text-uppercase">Flypaper Traps</h3>
+                            <p><strong>Example:</strong> <em>Drosera, Pinguicula</em></p>
+                            <p>Sticky mucilage droplets mimic nectar. Once the insect is stuck, enzymes begin the external digestion process.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 mb-4">
+                        <div class="trap-card">
+                            <i class="fas fa-wind trap-icon"></i>
+                            <h3 class="text-uppercase">Suction Traps</h3>
+                            <p><strong>Example:</strong> <em>Utricularia</em></p>
+                            <p>A high-speed vacuum trap. When a trigger hair is touched, the bladder door opens and sucks in prey within milliseconds.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-5 mb-5">
+                    <a class="btn btn-xl btn-outline-dark" href="index.html">Return to Main Page</a>
+                </div>
+                    </div>
+                </div>
+            </div>
+            <div style="overflow: hidden; line-height: 0; transform: rotate(180deg); margin-top: 50px;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none" style="width: 100%; height: 60px; display: block; fill: #0A420A;">
+                    <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+                </svg>               
+            </div>
+        </section>
+
+         <footer class="footer bg-plant text-plant_dark text-center" style="color: #0A420A">
+            <div class="container">
+                <div class="row">        
+                    <div class="col-lg-4 mb-5 mb-lg-0">
+                        <h4 class="text-uppercase mb-4">Academic Context</h4>
+                        <p class="lead mb-0">
+                            <strong>MSc in Bioinformatics</strong>
+                        <br />
+                        Universitat Pompeu Fabra (UPF)
+                        <br />        
+                        <span style="font-size: 0.9em;">
+                            in collaboration with<br>
+                            Universitat de Barcelona (UB)
+                        </span>
+                        </p>
+                    </div>
+                    <div class="col-lg-4 mb-5 mb-lg-0">
+                        <h4 class="text-uppercase mb-4">Connect</h4>
+                        <a class="btn btn-outline-light btn-social mx-1" href="https://www.linkedin.com/in/ramona-walch-4b4048343" target="_blank">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                    <div class="col-lg-4">
+                        <h4 class="text-uppercase mb-4">About this Project</h4>
+                        <p class="lead mb-0">
+                            A scientific portfolio analyzing the 
+                            molecular mechanisms and habitats of carnivorous plants.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <div class="copyright py-4 text-center text-white">
+            <div class="container"><small>Copyright &copy; 2026 Ramona M. Walch </small></div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="js/scripts.js"></script>
+    </body>
+</html>
